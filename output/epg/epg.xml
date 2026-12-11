@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<tv date="20261210225605 +0800">
+<tv date="20261211114844 +0800">
 	<channel id="CCTV-1">
 		<display-name lang="zh">CCTV-1</display-name>
 	</channel>
@@ -10401,8 +10401,11 @@
 	<programme channel="河北卫视" start="20261210233000 +0800" stop="20261210235800 +0800">
 		<title lang="zh">你好京津冀</title>
 	</programme>
-	<programme channel="河北卫视" start="20261210235800 +0800" stop="20261211002400 +0800">
+	<programme channel="河北卫视" start="20261210235800 +0800" stop="20261211000000 +0800">
 		<title lang="zh">城市烟火(10)</title>
+	</programme>
+	<programme channel="河北卫视" start="20261211000000 +0800" stop="20261211002400 +0800">
+		<title lang="zh">开始</title>
 	</programme>
 	<programme channel="河北卫视" start="20261211063000 +0800" stop="20261211070000 +0800">
 		<title lang="zh">冀时全播报</title>
@@ -10413,13 +10416,7 @@
 	<programme channel="河北卫视" start="20261211070600 +0800" stop="20261211072400 +0800">
 		<title lang="zh">海底小纵队Ⅺ(23)</title>
 	</programme>
-	<programme channel="河北卫视" start="20261211105500 +0800" stop="20261211115500 +0800">
-		<title lang="zh">国际雪联单板滑雪U型场地世界杯</title>
-	</programme>
-	<programme channel="河北卫视" start="20261211115500 +0800" stop="20261211125500 +0800">
-		<title lang="zh">国际雪联单板滑雪U型场地世界杯</title>
-	</programme>
-	<programme channel="河北卫视" start="20261211125500 +0800" stop="20261211132600 +0800">
+	<programme channel="河北卫视" start="20261211105500 +0800" stop="20261211132000 +0800">
 		<title lang="zh">国际雪联单板滑雪U型场地世界杯</title>
 	</programme>
 	<programme channel="河北卫视" start="20261211175600 +0800" stop="20261211183000 +0800">
@@ -10481,6 +10478,12 @@
 	</programme>
 	<programme channel="河北卫视" start="20261212233000 +0800" stop="20261212235800 +0800">
 		<title lang="zh">你好京津冀</title>
+	</programme>
+	<programme channel="河北卫视" start="20261213063000 +0800" stop="20261213070000 +0800">
+		<title lang="zh">冀时全播报</title>
+	</programme>
+	<programme channel="河北卫视" start="20261213070000 +0800" stop="20261213070600 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
 	</programme>
 	<channel id="海南卫视">
 		<display-name lang="zh">海南卫视</display-name>
@@ -10878,19 +10881,19 @@
 	<programme channel="海南卫视" start="20261210225000 +0800" stop="20261210232000 +0800">
 		<title lang="zh">风华正茂</title>
 	</programme>
-	<programme channel="海南卫视" start="20261210232000 +0800" stop="20261211001500 +0800">
+	<programme channel="海南卫视" start="20261210232000 +0800" stop="20261211000000 +0800">
 		<title lang="zh">卫视高尔夫</title>
 	</programme>
-	<programme channel="海南卫视" start="20261211001500 +0800" stop="20261211023500 +0800">
+	<programme channel="海南卫视" start="20261211000000 +0800" stop="20261211001800 +0800">
+		<title lang="zh">开始</title>
+	</programme>
+	<programme channel="海南卫视" start="20261211001800 +0800" stop="20261211024000 +0800">
 		<title lang="zh">凌晨剧场</title>
 	</programme>
-	<programme channel="海南卫视" start="20261211001500 +0800" stop="20261211023500 +0800">
-		<title lang="zh">凌晨剧场</title>
-	</programme>
-	<programme channel="海南卫视" start="20261211023500 +0800" stop="20261211030000 +0800">
+	<programme channel="海南卫视" start="20261211024000 +0800" stop="20261211030300 +0800">
 		<title lang="zh">潮起海之南</title>
 	</programme>
-	<programme channel="海南卫视" start="20261211030000 +0800" stop="20261211035000 +0800">
+	<programme channel="海南卫视" start="20261211030300 +0800" stop="20261211035000 +0800">
 		<title lang="zh">卫视高尔夫</title>
 	</programme>
 	<programme channel="海南卫视" start="20261211035000 +0800" stop="20261211042000 +0800">
@@ -10910,6 +10913,9 @@
 	</programme>
 	<programme channel="海南卫视" start="20261211070100 +0800" stop="20261211073300 +0800">
 		<title lang="zh">海南新闻联播</title>
+	</programme>
+	<programme channel="海南卫视" start="20261211073300 +0800" stop="20261211175800 +0800">
+		<title lang="zh">阳光剧场</title>
 	</programme>
 	<programme channel="海南卫视" start="20261211073300 +0800" stop="20261211175800 +0800">
 		<title lang="zh">阳光剧场</title>
@@ -10947,9 +10953,6 @@
 	<programme channel="海南卫视" start="20261212001500 +0800" stop="20261212023500 +0800">
 		<title lang="zh">凌晨剧场</title>
 	</programme>
-	<programme channel="海南卫视" start="20261212001500 +0800" stop="20261212023500 +0800">
-		<title lang="zh">凌晨剧场</title>
-	</programme>
 	<programme channel="海南卫视" start="20261212023500 +0800" stop="20261212030000 +0800">
 		<title lang="zh">步步为营</title>
 	</programme>
@@ -10973,6 +10976,9 @@
 	</programme>
 	<programme channel="海南卫视" start="20261212070100 +0800" stop="20261212073300 +0800">
 		<title lang="zh">海南新闻联播</title>
+	</programme>
+	<programme channel="海南卫视" start="20261212073300 +0800" stop="20261212175800 +0800">
+		<title lang="zh">阳光剧场</title>
 	</programme>
 	<programme channel="海南卫视" start="20261212073300 +0800" stop="20261212175800 +0800">
 		<title lang="zh">阳光剧场</title>
@@ -11015,6 +11021,33 @@
 	</programme>
 	<programme channel="海南卫视" start="20261213010000 +0800" stop="20261213023000 +0800">
 		<title lang="zh">凌晨剧场</title>
+	</programme>
+	<programme channel="海南卫视" start="20261213023000 +0800" stop="20261213032000 +0800">
+		<title lang="zh">纪录中国</title>
+	</programme>
+	<programme channel="海南卫视" start="20261213032000 +0800" stop="20261213035000 +0800">
+		<title lang="zh">卫视高尔夫</title>
+	</programme>
+	<programme channel="海南卫视" start="20261213035000 +0800" stop="20261213042000 +0800">
+		<title lang="zh">风华正茂</title>
+	</programme>
+	<programme channel="海南卫视" start="20261213042000 +0800" stop="20261213045600 +0800">
+		<title lang="zh">动漫剧场</title>
+	</programme>
+	<programme channel="海南卫视" start="20261213045600 +0800" stop="20261213062500 +0800">
+		<title lang="zh">凌晨剧场</title>
+	</programme>
+	<programme channel="海南卫视" start="20261213062500 +0800" stop="20261213070000 +0800">
+		<title lang="zh">潮起海之南</title>
+	</programme>
+	<programme channel="海南卫视" start="20261213070000 +0800" stop="20261213070100 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+	<programme channel="海南卫视" start="20261213070100 +0800" stop="20261213073300 +0800">
+		<title lang="zh">海南新闻联播</title>
+	</programme>
+	<programme channel="海南卫视" start="20261213073300 +0800" stop="20261213175800 +0800">
+		<title lang="zh">阳光剧场</title>
 	</programme>
 	<channel id="甘肃卫视">
 		<display-name lang="zh">甘肃卫视</display-name>
@@ -11496,9 +11529,6 @@
 	<programme channel="甘肃卫视" start="20261212005500 +0800" stop="20261212014500 +0800">
 		<title lang="zh">纪录30分</title>
 	</programme>
-	<programme channel="甘肃卫视" start="20261212005500 +0800" stop="20261212014500 +0800">
-		<title lang="zh">纪录30分</title>
-	</programme>
 	<programme channel="甘肃卫视" start="20261212032000 +0800" stop="20261212032800 +0800">
 		<title lang="zh">劳模纪录工程</title>
 	</programme>
@@ -11567,5 +11597,35 @@
 	</programme>
 	<programme channel="甘肃卫视" start="20261213005500 +0800" stop="20261213014300 +0800">
 		<title lang="zh">纪录30分</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213042800 +0800" stop="20261213045600 +0800">
+		<title lang="zh">丝路大讲堂</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213045600 +0800" stop="20261213052600 +0800">
+		<title lang="zh">纪录30分</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213064700 +0800" stop="20261213070000 +0800">
+		<title lang="zh">今日聚焦</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213070000 +0800" stop="20261213070100 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213070100 +0800" stop="20261213072500 +0800">
+		<title lang="zh">甘肃新闻</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213072500 +0800" stop="20261213075000 +0800">
+		<title lang="zh">丝路大讲堂</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213123000 +0800" stop="20261213125100 +0800">
+		<title lang="zh">午间20分</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213125100 +0800" stop="20261213130000 +0800">
+		<title lang="zh">劳模纪录工程</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213130000 +0800" stop="20261213130500 +0800">
+		<title lang="zh">午间天气预报</title>
+	</programme>
+	<programme channel="甘肃卫视" start="20261213130500 +0800" stop="20261213132000 +0800">
+		<title lang="zh">纪录片</title>
 	</programme>
 </tv>
